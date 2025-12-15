@@ -1,0 +1,3 @@
+[submodule "holystone-hs110w"]
+	path = holystone-hs110w
+	url = https://github.com/lancecaraccioli/holystone-hs110w.git
